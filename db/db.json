@@ -1,18 +1,210 @@
 {
-  "usuarios": [
+  "lugares": [
     {
-      "id": "187cb7e5-e097-4224-8bc7-b610c855e2b1",
-      "login": "admin",
-      "senha": "123",
-      "nome": "Administrador do Sistema",
-      "email": "admin@abc.com"
+      "id": 1,
+      "titulo": "Cristo Redentor",
+      "descricaoCurta": "Uma das sete maravilhas do mundo moderno no topo do Corcovado.",
+      "descricaoCompleta": "O Cristo Redentor é uma estátua art déco que retrata Jesus Cristo, localizada no topo do morro do Corcovado, a 709 metros acima do nível do mar, no Parque Nacional da Tijuca, com vista para a maior parte da cidade do Rio de Janeiro.",
+      "imagem": "assets/images/cristo.jpg",
+      "categoria": "Monumentos",
+      "preco": 85.50,
+      "tags": [
+        "História",
+        "Cultura",
+        "Vista Panorâmica",
+        "Cartão Postal"
+      ],
+      "destaque": true
     },
     {
-      "id": "ec37c83d-4b7f-458d-9e10-3fda7d37cd3e",
-      "login": "user",
-      "senha": "123",
-      "nome": "Usuario Comum",
-      "email": "user@abc.com"
+      "id": 2,
+      "titulo": "Cataratas do Iguaçu",
+      "descricaoCurta": "O maior conjunto de quedas d'água do mundo, na fronteira do Brasil.",
+      "descricaoCompleta": "As Cataratas do Iguaçu são um conjunto de cerca de 275 quedas de água no Rio Iguaçu, localizada entre o Parque Nacional do Iguaçu, Paraná, e o Parque Nacional Iguazú, em Misiones (Argentina).",
+      "imagem": "assets/images/cataratas.jpg",
+      "categoria": "Natureza",
+      "preco": 90.00,
+      "tags": [
+        "Ecoturismo",
+        "Aventura",
+        "Quedas d'água"
+      ],
+      "destaque": true
+    },
+    {
+      "id": 3,
+      "titulo": "Lençóis Maranhenses",
+      "descricaoCurta": "Um deserto único repleto de lagoas sazonais de água límpida.",
+      "descricaoCompleta": "O Parque Nacional dos Lençóis Maranhenses é uma área protegida na costa atlântica norte do Brasil. É conhecido pela sua vasta paisagem desértica de grandes dunas de areia branca e pelas lagoas sazonais de água da chuva.",
+      "imagem": "assets/images/lençois.webp",
+      "categoria": "Natureza",
+      "preco": 150.00,
+      "tags": [
+        "Lagoas",
+        "Dunas",
+        "Paraíso",
+        "Nordeste"
+      ],
+      "destaque": true
+    },
+    {
+      "id": 4,
+      "titulo": "Museu do Masp",
+      "descricaoCurta": "O principal cartão-postal cultural da Avenida Paulista em São Paulo.",
+      "descricaoCompleta": "O Museu de Arte de São Paulo Assis Chateaubriand é uma das mais importantes instituições culturais brasileiras. Conhecido pela sua arquitetura brutalista icônica com o vão livre de 74 metros.",
+      "imagem": "assets/images/museuMasp.jpg",
+      "categoria": "Cultura",
+      "preco": 60.00,
+      "tags": [
+        "Arte",
+        "Arquitetura",
+        "Exposições",
+        "São Paulo"
+      ],
+      "destaque": false
+    },
+    {
+      "id": 5,
+      "titulo": "Praia dos Carneiros",
+      "descricaoCurta": "Uma das praias mais bonitas do Brasil com sua famosa igrejinha.",
+      "descricaoCompleta": "Localizada em Tamandaré (PE), a Praia dos Carneiros permaneceu um lugar calmo e paradisíaco. Destaca-se por seus coqueirais, águas calmas e mornas, além da Capela de São Benedito do século XVIII.",
+      "imagem": "assets/images/praiacarneiros.jpg",
+      "categoria": "Praias",
+      "preco": 0.00,
+      "tags": [
+        "Mar",
+        "Relaxar",
+        "História",
+        "Pernambuco"
+      ],
+      "destaque": false
+    },
+    {
+      "id": 6,
+      "titulo": "Pelourinho",
+      "descricaoCurta": "O coração histórico e vibrante da cidade de Salvador.",
+      "descricaoCompleta": "O Pelourinho é o bairro histórico de Salvador, na Bahia. Suas ruas de paralelepípedos são cercadas por casarões coloniais coloridos e igrejas barrocas, como a de São Francisco.",
+      "imagem": "assets/images/pelourinho.jpg",
+      "categoria": "Cultura",
+      "preco": 0.00,
+      "tags": [
+        "História",
+        "Patrimônio",
+        "Axé",
+        "Bahia"
+      ],
+      "destaque": false
+    },
+    {
+      "id": 7,
+      "titulo": "Teatro Amazonas",
+      "descricaoCurta": "O símbolo máximo do Ciclo da Borracha no coração de Manaus.",
+      "descricaoCompleta": "Inaugurado em 1896, o Teatro Amazonas é a expressão mais significativa da riqueza da região durante o Ciclo da Borracha. É o principal patrimônio cultural arquitetônico do estado.",
+      "imagem": "assets/images/amazonas.jpg",
+      "categoria": "Cultura",
+      "preco": 40.00,
+      "tags": [
+        "Ópera",
+        "Arquitetura",
+        "Amazônia"
+      ],
+      "destaque": false
+    },
+    {
+      "id": 8,
+      "titulo": "Fernando de Noronha",
+      "descricaoCurta": "Santuário ecológico isolado com a vida marinha mais rica do país.",
+      "descricaoCompleta": "Um arquipélago vulcânico situado a cerca de 350 quilômetros da costa nordeste do Brasil. É mundialmente famoso pelas suas praias subdesenvolvidas e pela observação de golfinhos e tartarugas.",
+      "imagem": "assets/images/fernandonoronha.jpg",
+      "categoria": "Praias",
+      "preco": 170.00,
+      "tags": [
+        "Mergulho",
+        "Preservação",
+        "Exclusivo"
+      ],
+      "destaque": true
+    },
+    {
+      "id": 9,
+      "titulo": "Ouro Preto",
+      "descricaoCurta": "Cidade histórica mineira famosa por sua arte barroca e ladeiras.",
+      "descricaoCompleta": "Ouro Preto é uma cidade colonial nas montanhas de Minas Gerais. Conhecida por sua arquitetura barroca, que inclui pontes, fontes e igrejas douradas projetadas pelo escultor Aleijadinho.",
+      "imagem": "assets/images/ouropreto.jpg",
+      "categoria": "Monumentos",
+      "preco": 30.00,
+      "tags": [
+        "História",
+        "Minas Gerais",
+        "Barroco",
+        "Ladeiras"
+      ],
+      "destaque": false
+    },
+    {
+      "id": 10,
+      "titulo": "Chapada dos Veadeiros",
+      "descricaoCurta": "Berço de cristais, cachoeiras imponentes e misticismo em Goiás.",
+      "descricaoCompleta": "O Parque Nacional da Chapada dos Veadeiros está localizado no estado de Goiás. É famoso pelos seus deslumbrantes desfiladeiros de quartzito, cachoeiras de águas cristalinas e imensas trilhas na savana do Cerrado.",
+      "imagem": "assets/images/chapada.jpg",
+      "categoria": "Natureza",
+      "preco": 45.00,
+      "tags": [
+        "Trilhas",
+        "Cachoeiras",
+        "Cristais",
+        "Cerrado"
+      ],
+      "destaque": true
     }
-  ]
+  ],
+  "categorias": [
+    {
+      "id": "1",
+      "nome": "Monumentos"
+    },
+    {
+      "id": "2",
+      "nome": "Natureza"
+    },
+    {
+      "id": "3",
+      "nome": "Cultura"
+    },
+    {
+      "id": "4",
+      "nome": "Praias"
+    }
+  ],
+  "avaliacoes": [
+    {
+      "id": 1,
+      "lugarId": 1,
+      "nota": 5,
+      "usuario": "Carlos"
+    },
+    {
+      "id": 2,
+      "lugarId": 1,
+      "nota": 4,
+      "usuario": "Ana"
+    }
+  ],
+
+"usuarios": [
+  {
+    "id": "187cb7e5-e097-4224-8bc7-b610c855e2b1",
+    "login": "admin",
+    "senha": "123",
+    "nome": "Administrador do Sistema",
+    "email": "admin@abc.com"
+  },
+  {
+    "id": "ec37c83d-4b7f-458d-9e10-3fda7d37cd3e",
+    "login": "user",
+    "senha": "123",
+    "nome": "Usuario Comum",
+    "email": "user@abc.com"
+  }
+]
 }
