@@ -9,17 +9,21 @@ Sugerimos o uso das seguintes ferramentas acessíveis: [FullCalendar](https://fu
 
 ## Informações Gerais
 
-- Nome: 
-- Matrícula: 
-- Proposta de projeto escolhida: 
-- Breve descrição sobre seu projeto:
+Nome: Maria Fernanda Flores Costa
+- Matrícula: 927423
+- Proposta de projeto escolhida: Lugares Turísticos
+- Breve descrição sobre seu projeto: Site que permite ver detalhes sobre lugares turísticos do Brasil.
 
 ![HOME](public/assets/images/print1.png)
 
 **Print da tela com a implementação**
 
-<< Coloque aqui uma breve explicação da implementação feita nesta etapa>>
+<< Foram implementadas duas funcionalidades: 
+Gráfico de barras com atrações por cidade ou país: Quantidade de pontos turísticos por região. [Chart,js]
+Gráfico de avaliação média por lugar: Visualizar os nomes dos locais mais bem avaliados. [Chart,js]>>
 
 <<  ![PRIMEIRO GRAFICO](public/assets/images/print2.png) >>
+<<  ![PRIMEIRO GRAFICO](public/assets/images/print5.png) >>
 
 <<  ![SEGUNDO GRAFICO](public/assets/images/print3.png) >>
+<<  ![sEGUNDO GRAFICO](public/assets/images/print4.png)>>
