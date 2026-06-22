@@ -9,15 +9,17 @@ Sugerimos o uso das seguintes ferramentas acessíveis: [FullCalendar](https://fu
 
 ## Informações Gerais
 
-- Nome:
-- Matrícula:
-- Proposta de projeto escolhida:
+- Nome: 
+- Matrícula: 
+- Proposta de projeto escolhida: 
 - Breve descrição sobre seu projeto:
+
+![HOME](public/assets/images/print1.png)
 
 **Print da tela com a implementação**
 
 << Coloque aqui uma breve explicação da implementação feita nesta etapa>>
 
-<<  COLOQUE A IMAGEM DA TELA 1 AQUI >>
+<<  ![PRIMEIRO GRAFICO](public/assets/images/print2.png) >>
 
-<<  COLOQUE A IMAGEM DA TELA 2 AQUI >>
+<<  ![SEGUNDO GRAFICO](public/assets/images/print3.png) >>
